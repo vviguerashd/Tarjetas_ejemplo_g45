@@ -1,0 +1,105 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+
+section{
+    /* background-color: lightseagreen; */
+    width: 90%;
+    display: flex;
+}
+
+.tarjeta{
+    background-color: lightgrey;
+    width: 450px;
+    border-radius: 15px;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-family: "Raleway";
+    margin: 30px;
+    position: relative;
+}
+
+#color-fondo-1{
+    background-color: #c15252;
+    border-radius: 15px;
+    width: 490px;
+    height: 300px;
+    position: absolute;
+    top: 0;
+}
+
+#color-fondo-2{
+    background-color: #43351b;
+    border-radius: 15px;
+    width: 490px;
+    height: 300px;
+    position: absolute;
+    top: 0;
+}
+
+#color-fondo-3{
+    background-color:#b2b4b3;
+    border-radius: 15px;
+    width: 490px;
+    height: 300px;
+    position: absolute;
+    top: 0;
+}
+
+.tarjeta .figura{
+    width: 80%;
+    position: relative;
+    bottom: 8px;
+    height: 441.750px;
+}
+
+h2{
+    margin-top: 20px;
+    margin: 0 30px;
+}
+
+.entrega{
+    margin-top: 20px;
+    color:rgb(83, 83, 83);
+}
+
+.precios{
+    width: 450px;
+    display: flex; 
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.tachado{
+    margin-top: 20px;
+    padding-left: 30px;
+    color: red;
+    text-decoration-line: line-through;
+    font-weight: bold;
+}
+
+.precio{
+    margin-top: 20px;
+    margin-bottom: 20px;
+    padding-left: 30px;
+    font-weight: bold;
+    font-size: 30px;
+}
+
+.precios .carrito{
+    width: 30px;
+    position: absolute;
+    left: 430px;
+    top: 620px;
+}
+
+.precios .corazon{
+    width: 30px;
+    position: absolute;
+    left: 430px;
+    top: 20px;
+}
